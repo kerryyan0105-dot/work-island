@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": "2.0-draft",
-    "generated_at": "2026-12-13T18:47:27.877336+08:00",
-    "source_updated_at": "2026-12-13T18:47:27.832813+08:00"
+    "generated_at": "2026-12-13T19:10:16.753625+08:00",
+    "source_updated_at": "2026-12-13T19:10:16.714317+08:00"
   },
   "projects": [
     {
@@ -10,14 +10,14 @@
       "task_count": 4,
       "status_counts": {
         "已完成": 3,
-        "阻塞": 1
+        "执行中": 1
       },
-      "last_updated_rel": "8小时前",
+      "last_updated_rel": "20分钟前",
       "tasks": [
         {
           "id": "P-001-T01",
           "state": "已完成",
-          "updated_rel": "10小时前"
+          "updated_rel": "11小时前"
         },
         {
           "id": "P-001-T07",
@@ -27,12 +27,12 @@
         {
           "id": "P-001-T05",
           "state": "已完成",
-          "updated_rel": "10小时前"
+          "updated_rel": "11小时前"
         },
         {
           "id": "P-001-T06",
-          "state": "阻塞",
-          "updated_rel": "10小时前"
+          "state": "执行中",
+          "updated_rel": "20分钟前"
         }
       ]
     },
@@ -42,12 +42,12 @@
       "status_counts": {
         "执行中": 1
       },
-      "last_updated_rel": "10小时前",
+      "last_updated_rel": "11小时前",
       "tasks": [
         {
           "id": "P-002-T01",
           "state": "执行中",
-          "updated_rel": "10小时前"
+          "updated_rel": "11小时前"
         }
       ]
     },
@@ -104,7 +104,7 @@
         {
           "id": "P-005-T01",
           "state": "待审核",
-          "updated_rel": "6小时前",
+          "updated_rel": "7小时前",
           "name": "家庭阳台休闲角优化建议编制",
           "stage": "Boss 补充指令（2026-12-13）：本任务定位调整为 A线·文字版辅助成果，继续执行不中断；保留全部过程记录与 v1-v3 成果，但不得标记为阳台视觉设计最终交付。视觉设计最终交付由 B线（P-005-T02）承担",
           "next": "作为辅助成果维持现状，配合 B线提供文字建议支撑；不再单独追求视觉交付升级",
@@ -147,7 +147,7 @@
         "待审核": 1,
         "执行中": 1
       },
-      "last_updated_rel": "5小时前",
+      "last_updated_rel": "6小时前",
       "tasks": [
         {
           "id": "P-006-T01",
@@ -177,12 +177,12 @@
         {
           "id": "P-006-T06",
           "state": "待审核",
-          "updated_rel": "6小时前"
+          "updated_rel": "7小时前"
         },
         {
           "id": "P-006-T07",
           "state": "执行中",
-          "updated_rel": "5小时前"
+          "updated_rel": "6小时前"
         }
       ]
     },
@@ -207,10 +207,25 @@
       "status_counts": {
         "执行中": 1
       },
-      "last_updated_rel": "刚刚",
+      "last_updated_rel": "17分钟前",
       "tasks": [
         {
           "id": "P-008-T01",
+          "state": "执行中",
+          "updated_rel": "17分钟前"
+        }
+      ]
+    },
+    {
+      "project_id": "P-009",
+      "task_count": 1,
+      "status_counts": {
+        "执行中": 1
+      },
+      "last_updated_rel": "刚刚",
+      "tasks": [
+        {
+          "id": "P-009-T01",
           "state": "执行中",
           "updated_rel": "刚刚"
         }
