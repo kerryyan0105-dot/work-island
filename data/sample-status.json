@@ -1,0 +1,16 @@
+{
+  "task_id": "P-005-T02",
+  "title": "B线·阳台实景视觉设计（P-005-T01 最终视觉交付）",
+  "status": "待Boss终验",
+  "assignee": "灵光（执行）· Boss（验收）",
+  "progress": "改造后完整实景效果模拟图两张已交付，视觉方向已获 Boss 认可，待终验",
+  "updated_at": "2026-12-13 12:50",
+  "images": [
+    {"name": "改造后实景效果模拟 · 沙发视角（对应实拍原图1）", "src": "assets/P-005-T02-effect-sofa.jpg"},
+    {"name": "改造后实景效果模拟 · 柜顶视角（对应实拍原图2）", "src": "assets/P-005-T02-effect-cabinet.jpg"}
+  ],
+  "docs": [
+    {"name": "设计说明与实施清单（ai-hub 仓库）", "href": "https://github.com/kerryyan0105-dot/ai-hub/blob/main/outputs/P-005/B%E7%BA%BF%E9%98%B3%E5%8F%B0%E5%AE%9E%E6%99%AF%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1-%E6%95%88%E6%9E%9C%E6%A8%A1%E6%8B%9F%E8%AF%B4%E6%98%8E.md"}
+  ],
+  "last_decision": ""
+}

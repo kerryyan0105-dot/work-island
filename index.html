@@ -9,7 +9,15 @@
 <section class="panel"><div class="panelhead"><h2>01 / AI 协作网络</h2><span class="sub">COLLABORATION NODES</span></div><div class="agents"><div class="agent"><div class="orb">✳</div><strong>ChatGPT</strong><small>统筹 · 研究 · 方案</small></div><div class="agent"><div class="orb">⌘</div><strong>Muse</strong><small>独立审查 · 质量控制</small></div><div class="agent"><div class="orb">◈</div><strong>灵光</strong><small>执行 · 整理 · 归档</small></div></div><div class="hint">以上为逻辑角色示意，不代表已与外部 AI 实时连通；实际状态以各节点回执为准。</div></section>
 <section class="panel"><div class="panelhead"><h2>02 / 项目任务中心</h2><span class="sub">PROJECT CONTROL</span></div><div class="projects" id="projects"></div></section>
 <section class="panel"><div class="panelhead"><h2>03 / 待办清单</h2><span class="sub">ACTION QUEUE</span></div><div class="todo" id="todos"></div></section>
+<<<<<<< HEAD
+<<<<<<< HEAD
 <section class="panel"><div class="panelhead"><h2>07 / 任务快照（只读）</h2><span class="sub">READ-ONLY SNAPSHOT</span></div><div id="snapshot"><div class="snapok">快照加载中…</div></div><div class="hint">本区数据来自公开快照文件，只读，不可在本页修改任务。<b>点击任务条目可展开详情</b>：任务名称、当前进展、最近回执、下一步与成果入口。仅显式登记公开的任务展示完整信息，其余只显示编号与状态。读取失败时显示异常，不回退旧数据。</div><div style="margin-top:10px"><button class="btn" onclick="loadSnapshot()">刷新快照</button></div></section></main><aside>
+=======
+=======
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+<section class="panel"><div class="panelhead"><h2>03.5 / 实战样本 · 成果预览与裁决</h2><span class="sub">P-005-T01 SAMPLE · A线闭环</span></div><div id="sampleBox"><div class="snapok">样本状态加载中…</div></div><div class="hint">状态来自公开状态文件，随台账真实回写刷新；点击「通过 / 退回」会打开预填好的裁决单，确认提交后由灵光定时取单回写台账并同步本页状态。实拍原图涉及隐私不上公开页，此处仅展示改造效果模拟图。</div></section>
+<section class="panel"><div class="panelhead"><h2>07 / 任务快照（只读）</h2><span class="sub">READ-ONLY SNAPSHOT</span></div><div id="snapshot"><div class="snapok">快照加载中…</div></div><div class="hint">本区数据来自公开快照文件，仅展示项目代号、任务数、状态分布与粗粒度更新时间；只读，不可在本页修改任务。读取失败时显示异常，不回退旧数据。</div><div style="margin-top:10px"><button class="btn" onclick="loadSnapshot()">刷新快照</button></div></section></main><aside>
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
 <section class="panel"><div class="panelhead"><h2>04 / 快捷工作台</h2><span class="sub">QUICK ACTIONS</span></div><div class="actions"><button class="action" onclick="quick('新建项目')"><span class="ico">⊕</span><b>新建项目</b><small>从想法到执行计划</small></button><button class="action" onclick="quick('工作巡检')"><span class="ico">◉</span><b>工作巡检</b><small>进度、卡点与风险</small></button><button class="action" onclick="quick('独立审查')"><span class="ico">⌕</span><b>独立审查</b><small>事实、逻辑、表达</small></button><button class="action" onclick="quick('工作日报')"><span class="ico">▤</span><b>工作日报</b><small>整理执行回执</small></button></div></section>
 <section class="panel"><div class="panelhead"><h2>05 / 工作动态</h2></div><div class="feed"><div class="feedrow">● 工作指挥舱静态网页已部署后可访问。</div><div class="feedrow">● 项目状态采用本地示例数据。</div><div class="feedrow">● 点击“推进”可生成对应执行指令。</div></div></section>
 <section class="panel"><div class="panelhead"><h2>06 / 使用说明</h2></div><p class="muted">可新增项目、编辑状态、勾选待办、复制推进指令。数据保存在当前浏览器本地，不会自动跨设备同步。</p><div class="hint">后续接入方向：GitHub 任务台账 → Muse / 灵光回执 → 自动状态同步与异常提醒。</div></section></aside></div><div class="footer">CHATGPT WORKSPACE · V2.0 · READ-ONLY SNAPSHOT · LOCAL-FIRST · HUMAN-IN-THE-LOOP</div></div>
@@ -82,4 +90,36 @@ async function loadSnapshot(){
 render();
 loadSnapshot();
 setInterval(loadSnapshot,300000);
+const SAMPLE_URL="data/sample-status.json";
+function decide(taskId,decision){
+  const title="【Boss裁决】"+taskId+" "+decision;
+  const body="任务编号："+taskId+"\n裁决："+decision+"\n裁决说明：（可补充，可留空）\n\n本裁决由灵光定时取单，回写任务台账并同步岛台状态。";
+  window.open("https://github.com/kerryyan0105-dot/ai-hub/issues/new?title="+encodeURIComponent(title)+"&body="+encodeURIComponent(body)+"&labels=boss-decision","_blank");
+}
+async function loadSample(){
+  const box=$("sampleBox");
+  box.innerHTML='<div class="snapok">样本状态加载中…</div>';
+  let s;
+  try{
+    const r=await fetch(SAMPLE_URL,{cache:"no-store"});
+    if(!r.ok)throw new Error("网络返回异常（HTTP "+r.status+"）");
+    s=await r.json();
+    if(!s||!s.task_id||!s.status)throw new Error("状态文件结构异常");
+  }catch(e){box.innerHTML='<div class="snaperr">⚠ 样本状态读取失败：'+esc(e&&e.message?e.message:"异常")+'。为避免误导不显示旧数据，请刷新重试。</div>';return}
+  try{
+    const pending=["待审核","待Boss终验"].includes(s.status);
+    const badge=pending?'<span class="status risk" style="border-color:#8a5a2a;background:#2a2013;color:#e6c77e;font-weight:700">⏳ '+esc(s.status)+' · 等 Boss 裁决</span>':'<span class="status '+(s.status==="已完成"?"done":"")+'">'+esc(s.status)+'</span>';
+    const imgs=(s.images||[]).map(im=>'<figure style="margin:10px 0"><a href="'+esc(im.src)+'" target="_blank"><img src="'+esc(im.src)+'" alt="'+esc(im.name)+'" style="width:100%;border-radius:10px;border:1px solid #293631;display:block"></a><figcaption class="muted" style="font-size:11px;margin-top:4px">'+esc(im.name)+'（点击看原图）</figcaption></figure>').join("");
+    const docs=(s.docs||[]).map(d=>'<a href="'+esc(d.href)+'" target="_blank" style="color:var(--mint);font-size:12px">📄 '+esc(d.name)+'</a>').join(" · ");
+    box.innerHTML='<div class="project"><div class="projecttop"><h3>'+esc(s.task_id)+' · '+esc(s.title)+'</h3>'+badge+'</div>'
+      +'<p style="font-size:12px">负责人：'+esc(s.assignee)+'<br>进度：'+esc(s.progress)+'</p>'
+      +imgs+(docs?'<p>'+docs+'</p>':"")
+      +'<div class="projectfoot"><span class="muted">状态更新：'+esc(s.updated_at)+'（真实回写）</span><span>'
+      +'<button class="btn primary" onclick="decide(\''+esc(s.task_id)+'\',\'通过\')">✓ 通过</button> '
+      +'<button class="btn" onclick="decide(\''+esc(s.task_id)+'\',\'退回修改\')">↩ 退回</button></span></div></div>'
+      +(s.last_decision?'<div class="hint">最近裁决：'+esc(s.last_decision)+'</div>':"");
+  }catch(e){box.innerHTML='<div class="snaperr">⚠ 样本内容校验未通过，不显示旧数据。</div>'}
+}
+loadSample();
+setInterval(loadSample,300000);
 </script></body></html>

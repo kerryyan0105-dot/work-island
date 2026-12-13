@@ -1,8 +1,18 @@
 {
   "meta": {
     "schema_version": "2.0-draft",
+<<<<<<< HEAD
+<<<<<<< HEAD
     "generated_at": "2026-12-13T11:50:45.633303+08:00",
     "source_updated_at": "2026-12-13T11:50:45.603070+08:00"
+=======
+    "generated_at": "2026-12-13T12:49:41.175095+08:00",
+    "source_updated_at": "2026-12-13T12:37:23.672658+08:00"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+    "generated_at": "2026-12-13T12:49:41.175095+08:00",
+    "source_updated_at": "2026-12-13T12:37:23.672658+08:00"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
   },
   "projects": [
     {
@@ -12,27 +22,67 @@
         "已完成": 3,
         "阻塞": 1
       },
+<<<<<<< HEAD
+<<<<<<< HEAD
       "last_updated_rel": "1小时前",
+=======
+      "last_updated_rel": "2小时前",
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+      "last_updated_rel": "2小时前",
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
       "tasks": [
         {
           "id": "P-001-T01",
           "state": "已完成",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "3小时前"
+=======
+          "updated_rel": "4小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "4小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         },
         {
           "id": "P-001-T07",
           "state": "已完成",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "1小时前"
+=======
+          "updated_rel": "2小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "2小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         },
         {
           "id": "P-001-T05",
           "state": "已完成",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "3小时前"
+=======
+          "updated_rel": "4小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "4小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         },
         {
           "id": "P-001-T06",
           "state": "阻塞",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "3小时前"
+=======
+          "updated_rel": "4小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "4小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         }
       ]
     },
@@ -42,12 +92,28 @@
       "status_counts": {
         "执行中": 1
       },
+<<<<<<< HEAD
+<<<<<<< HEAD
       "last_updated_rel": "3小时前",
+=======
+      "last_updated_rel": "4小时前",
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+      "last_updated_rel": "4小时前",
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
       "tasks": [
         {
           "id": "P-002-T01",
           "state": "执行中",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "3小时前"
+=======
+          "updated_rel": "4小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "4小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         }
       ]
     },
@@ -58,22 +124,54 @@
         "已完成": 2,
         "执行中": 1
       },
+<<<<<<< HEAD
+<<<<<<< HEAD
       "last_updated_rel": "11小时前",
+=======
+      "last_updated_rel": "12小时前",
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+      "last_updated_rel": "12小时前",
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
       "tasks": [
         {
           "id": "P-003-T01",
           "state": "已完成",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "12小时前"
+=======
+          "updated_rel": "13小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "13小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         },
         {
           "id": "P-003-T02",
           "state": "已完成",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "11小时前"
+=======
+          "updated_rel": "12小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "12小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         },
         {
           "id": "P-003-T03",
           "state": "执行中",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "11小时前"
+=======
+          "updated_rel": "12小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "12小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         }
       ]
     },
@@ -83,30 +181,73 @@
       "status_counts": {
         "待分派": 1
       },
+<<<<<<< HEAD
+<<<<<<< HEAD
       "last_updated_rel": "1小时前",
+=======
+      "last_updated_rel": "2小时前",
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+      "last_updated_rel": "2小时前",
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
       "tasks": [
         {
           "id": "P-004-T01",
           "state": "待分派",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "1小时前"
+=======
+          "updated_rel": "2小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "2小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         }
       ]
     },
     {
       "project_id": "P-005",
+<<<<<<< HEAD
+<<<<<<< HEAD
       "task_count": 1,
       "status_counts": {
         "待审核": 1
       },
       "last_updated_rel": "异常：时间在未来（5分钟后）",
+=======
+=======
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+      "task_count": 2,
+      "status_counts": {
+        "待审核": 2
+      },
+      "last_updated_rel": "12分钟前",
+<<<<<<< HEAD
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
       "tasks": [
         {
           "id": "P-005-T01",
           "state": "待审核",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "异常：时间在未来（5分钟后）",
           "name": "家庭阳台休闲角优化建议编制",
           "stage": "Boss 整改单落实：以两张实拍照片为唯一空间基础重做视觉交付（v3 实拍标注版）：问题标注图两张、暖光氛围效果模拟图一张（真实照片调色+方案标注，非渲染图）、局部示意图两张、设计说明与实施清单（移动调整/低成本添置/可选升级）。登记制验收标准首次落卡。维持待审核等 Boss 终验",
           "next": "Boss 终审：①成果质量是否达标；②实景标注图是否允许发布到公开岛台页（隐私裁决）；③通过即归档完成",
+=======
+=======
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+          "updated_rel": "56分钟前",
+          "name": "家庭阳台休闲角优化建议编制",
+          "stage": "Boss 补充指令（2026-12-13）：本任务定位调整为 A线·文字版辅助成果，继续执行不中断；保留全部过程记录与 v1-v3 成果，但不得标记为阳台视觉设计最终交付。视觉设计最终交付由 B线（P-005-T02）承担",
+          "next": "作为辅助成果维持现状，配合 B线提供文字建议支撑；不再单独追求视觉交付升级",
+<<<<<<< HEAD
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
           "log": [
             {
               "t": "2026-12-13T11:55:00+08:00",
@@ -130,47 +271,132 @@
               "url": "https://kerryyan0105-dot.github.io/work-island/outputs/P-005-T01.html"
             }
           ]
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+        },
+        {
+          "id": "P-005-T02",
+          "state": "待审核",
+          "updated_rel": "12分钟前"
+<<<<<<< HEAD
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         }
       ]
     },
     {
       "project_id": "P-006",
+<<<<<<< HEAD
+<<<<<<< HEAD
       "task_count": 6,
       "status_counts": {
         "待分派": 5,
         "待审核": 1
       },
       "last_updated_rel": "异常：时间在未来（5分钟后）",
+=======
+=======
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+      "task_count": 7,
+      "status_counts": {
+        "待分派": 5,
+        "待审核": 1,
+        "执行中": 1
+      },
+      "last_updated_rel": "12分钟前",
+<<<<<<< HEAD
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
       "tasks": [
         {
           "id": "P-006-T01",
           "state": "待分派",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "7分钟前"
+=======
+          "updated_rel": "1小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "1小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         },
         {
           "id": "P-006-T02",
           "state": "待分派",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "7分钟前"
+=======
+          "updated_rel": "1小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "1小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         },
         {
           "id": "P-006-T03",
           "state": "待分派",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "7分钟前"
+=======
+          "updated_rel": "1小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "1小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         },
         {
           "id": "P-006-T04",
           "state": "待分派",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "7分钟前"
+=======
+          "updated_rel": "1小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "1小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         },
         {
           "id": "P-006-T05",
           "state": "待分派",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "7分钟前"
+=======
+          "updated_rel": "1小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+          "updated_rel": "1小时前"
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         },
         {
           "id": "P-006-T06",
           "state": "待审核",
+<<<<<<< HEAD
+<<<<<<< HEAD
           "updated_rel": "异常：时间在未来（5分钟后）"
+=======
+=======
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+          "updated_rel": "56分钟前"
+        },
+        {
+          "id": "P-006-T07",
+          "state": "执行中",
+          "updated_rel": "12分钟前"
+<<<<<<< HEAD
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
+=======
+>>>>>>> 9ef875a ([lingguang] 岛台样本状态回写（Boss裁决）)
         }
       ]
     }
