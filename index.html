@@ -48,20 +48,10 @@ function taskBlock(t,pi,ti){
   }
   return '<div class="taskitem'+(open?" open":"")+'" role="button" tabindex="0" data-tk="'+key+'" aria-expanded="'+(open?"true":"false")+'">'+inner+'</div>';
 }
-function bindTaskToggle(box){box.querySelectorAll(".taskitem").forEach(el=>{const h=()=>{const k=el.getAttribute("data-tk");openTask.has(k)?openTask.delete(k):openTask.add(k);loadSnapshot()};el.addEventListener("click",h);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();h()}})})}
-let snapLoaded=false;
-async function loadSnapshot(){
-  const box=$("snapshot");
-  if(!snapLoaded)box.innerHTML='<div class="snapok">快照加载中…</div>';
-  let d;
-  try{
-    const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),8000);
-    const r=await fetch(SNAPSHOT_URL,{cache:"no-store",signal:ctrl.signal});
-    clearTimeout(timer);
-    if(!r.ok)throw new Error("网络返回异常（HTTP "+r.status+"）");
-    d=await r.json();
-  }catch(e){if(!snapLoaded)snapError(e&&e.name==="AbortError"?"加载超时，请点「刷新快照」重试":(e&&e.message?e.message:"无法获取快照文件"));return}
-  snapLoaded=true;
+function bindTaskToggle(box){box.querySelectorAll(".taskitem").forEach(el=>{const h=()=>{const k=el.getAttribute("data-tk");openTask.has(k)?openTask.delete(k):openTask.add(k);renderSnapshot()};el.addEventListener("click",h);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();h()}})})}
+let snapLoaded=false,snapData=null;
+function renderSnapshot(){
+  const box=$("snapshot"),d=snapData;
   try{
     if(!d||!Array.isArray(d.projects))throw new Error("快照结构异常");
     const rows=d.projects.map((p,pi)=>{
@@ -75,6 +65,19 @@ async function loadSnapshot(){
     box.innerHTML=rows.join("")+gen;
     bindTaskToggle(box);
   }catch(e){snapError("快照内容校验未通过（"+(e&&e.message?e.message:"格式异常")+"）")}
+}
+async function loadSnapshot(){
+  const box=$("snapshot");
+  if(!snapLoaded)box.innerHTML='<div class="snapok">快照加载中…</div>';
+  let d;
+  try{
+    const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),8000);
+    const r=await fetch(SNAPSHOT_URL,{cache:"no-store",signal:ctrl.signal});
+    clearTimeout(timer);
+    if(!r.ok)throw new Error("网络返回异常（HTTP "+r.status+"）");
+    d=await r.json();
+  }catch(e){if(!snapLoaded)snapError(e&&e.name==="AbortError"?"加载超时，请点「刷新快照」重试":(e&&e.message?e.message:"无法获取快照文件"));return}
+  snapData=d;snapLoaded=true;renderSnapshot();
 }
 render();
 loadSnapshot();
