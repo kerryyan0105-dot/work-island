@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": "2.0-draft",
-    "generated_at": "2026-12-13T12:59:38.820769+08:00",
-    "source_updated_at": "2026-12-13T12:53:52.674146+08:00"
+    "generated_at": "2026-12-13T13:18:01.551953+08:00",
+    "source_updated_at": "2026-12-13T13:18:01.451062+08:00"
   },
   "projects": [
     {
@@ -12,27 +12,27 @@
         "已完成": 3,
         "阻塞": 1
       },
-      "last_updated_rel": "2小时前",
+      "last_updated_rel": "3小时前",
       "tasks": [
         {
           "id": "P-001-T01",
           "state": "已完成",
-          "updated_rel": "4小时前"
+          "updated_rel": "5小时前"
         },
         {
           "id": "P-001-T07",
           "state": "已完成",
-          "updated_rel": "2小时前"
+          "updated_rel": "3小时前"
         },
         {
           "id": "P-001-T05",
           "state": "已完成",
-          "updated_rel": "4小时前"
+          "updated_rel": "5小时前"
         },
         {
           "id": "P-001-T06",
           "state": "阻塞",
-          "updated_rel": "4小时前"
+          "updated_rel": "5小时前"
         }
       ]
     },
@@ -42,12 +42,12 @@
       "status_counts": {
         "执行中": 1
       },
-      "last_updated_rel": "4小时前",
+      "last_updated_rel": "5小时前",
       "tasks": [
         {
           "id": "P-002-T01",
           "state": "执行中",
-          "updated_rel": "4小时前"
+          "updated_rel": "5小时前"
         }
       ]
     },
@@ -83,12 +83,12 @@
       "status_counts": {
         "待分派": 1
       },
-      "last_updated_rel": "2小时前",
+      "last_updated_rel": "3小时前",
       "tasks": [
         {
           "id": "P-004-T01",
           "state": "待分派",
-          "updated_rel": "2小时前"
+          "updated_rel": "3小时前"
         }
       ]
     },
@@ -96,9 +96,10 @@
       "project_id": "P-005",
       "task_count": 2,
       "status_counts": {
-        "待审核": 2
+        "待审核": 1,
+        "已完成": 1
       },
-      "last_updated_rel": "22分钟前",
+      "last_updated_rel": "刚刚",
       "tasks": [
         {
           "id": "P-005-T01",
@@ -133,8 +134,8 @@
         },
         {
           "id": "P-005-T02",
-          "state": "待审核",
-          "updated_rel": "22分钟前"
+          "state": "已完成",
+          "updated_rel": "刚刚"
         }
       ]
     },
@@ -146,7 +147,7 @@
         "待审核": 1,
         "执行中": 1
       },
-      "last_updated_rel": "5分钟前",
+      "last_updated_rel": "24分钟前",
       "tasks": [
         {
           "id": "P-006-T01",
@@ -181,7 +182,7 @@
         {
           "id": "P-006-T07",
           "state": "执行中",
-          "updated_rel": "5分钟前"
+          "updated_rel": "24分钟前"
         }
       ]
     }
