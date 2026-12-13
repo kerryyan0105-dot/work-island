@@ -1,25 +1,26 @@
 {
   "meta": {
     "schema_version": "2.0-draft",
-    "generated_at": "2026-12-13T01:37:24.869803+08:00",
-    "source_updated_at": "2026-12-13T01:37:24.840635+08:00"
+    "generated_at": "2026-12-13T09:35:58.460140+08:00",
+    "source_updated_at": "2026-12-13T09:35:47.735729+08:00"
   },
   "projects": [
     {
       "project_id": "P-001",
-      "task_count": 2,
+      "task_count": 4,
       "status_counts": {
-        "已完成": 2
+        "已完成": 3,
+        "阻塞": 1
       },
-      "last_updated_rel": "刚刚"
+      "last_updated_rel": "1小时前"
     },
     {
       "project_id": "P-002",
       "task_count": 1,
       "status_counts": {
-        "阻塞": 1
+        "执行中": 1
       },
-      "last_updated_rel": "4小时前"
+      "last_updated_rel": "1小时前"
     },
     {
       "project_id": "P-003",
@@ -28,7 +29,7 @@
         "已完成": 2,
         "执行中": 1
       },
-      "last_updated_rel": "1小时前"
+      "last_updated_rel": "9小时前"
     },
     {
       "project_id": "P-004",
@@ -36,7 +37,7 @@
       "status_counts": {
         "待分派": 1
       },
-      "last_updated_rel": "10小时前"
+      "last_updated_rel": "18小时前"
     }
   ]
 }
