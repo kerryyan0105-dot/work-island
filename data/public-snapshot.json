@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": "2.0-draft",
-    "generated_at": "2026-12-13T10:52:22.038064+08:00",
-    "source_updated_at": "2026-12-13T10:52:11.657478+08:00"
+    "generated_at": "2026-12-13T10:57:37.393948+08:00",
+    "source_updated_at": "2026-12-13T10:57:37.352558+08:00"
   },
   "projects": [
     {
@@ -12,7 +12,29 @@
         "已完成": 3,
         "阻塞": 1
       },
-      "last_updated_rel": "40分钟前"
+      "last_updated_rel": "45分钟前",
+      "tasks": [
+        {
+          "id": "P-001-T01",
+          "state": "已完成",
+          "updated_rel": "2小时前"
+        },
+        {
+          "id": "P-001-T07",
+          "state": "已完成",
+          "updated_rel": "45分钟前"
+        },
+        {
+          "id": "P-001-T05",
+          "state": "已完成",
+          "updated_rel": "2小时前"
+        },
+        {
+          "id": "P-001-T06",
+          "state": "阻塞",
+          "updated_rel": "2小时前"
+        }
+      ]
     },
     {
       "project_id": "P-002",
@@ -20,7 +42,14 @@
       "status_counts": {
         "执行中": 1
       },
-      "last_updated_rel": "2小时前"
+      "last_updated_rel": "2小时前",
+      "tasks": [
+        {
+          "id": "P-002-T01",
+          "state": "执行中",
+          "updated_rel": "2小时前"
+        }
+      ]
     },
     {
       "project_id": "P-003",
@@ -29,7 +58,24 @@
         "已完成": 2,
         "执行中": 1
       },
-      "last_updated_rel": "10小时前"
+      "last_updated_rel": "10小时前",
+      "tasks": [
+        {
+          "id": "P-003-T01",
+          "state": "已完成",
+          "updated_rel": "11小时前"
+        },
+        {
+          "id": "P-003-T02",
+          "state": "已完成",
+          "updated_rel": "10小时前"
+        },
+        {
+          "id": "P-003-T03",
+          "state": "执行中",
+          "updated_rel": "10小时前"
+        }
+      ]
     },
     {
       "project_id": "P-004",
@@ -37,7 +83,14 @@
       "status_counts": {
         "待分派": 1
       },
-      "last_updated_rel": "40分钟前"
+      "last_updated_rel": "45分钟前",
+      "tasks": [
+        {
+          "id": "P-004-T01",
+          "state": "待分派",
+          "updated_rel": "45分钟前"
+        }
+      ]
     },
     {
       "project_id": "P-005",
@@ -45,7 +98,40 @@
       "status_counts": {
         "待审核": 1
       },
-      "last_updated_rel": "刚刚"
+      "last_updated_rel": "刚刚",
+      "tasks": [
+        {
+          "id": "P-005-T01",
+          "state": "待审核",
+          "updated_rel": "刚刚",
+          "name": "家庭阳台休闲角优化建议编制",
+          "stage": "初稿已交付并核对通过；用户补充阳台实拍照片，灵光出 v2 照片细化版（细化摆位+布局俯视图），成果页已更新发布，维持待审核等 Boss 终验",
+          "next": "Boss 终审：通过即归档完成，或提修改意见",
+          "log": [
+            {
+              "t": "2026-12-13T10:52:11+08:00",
+              "by": "user",
+              "what": "补充阳台实拍照片两张（沙发视角、柜顶特写）"
+            },
+            {
+              "t": "2026-12-13T10:52:11+08:00",
+              "by": "lingguang",
+              "what": "照片核对并交付 v2 照片细化版：地面花盆收拢垫高、香薰灯挪高、柜顶留白（红灯笼建议节日后收起）、边几理线、可选补暖光阅读灯"
+            },
+            {
+              "t": "2026-12-13T10:57:37+08:00",
+              "by": "lingguang",
+              "what": "Boss整改单落实：快照新增任务级展示（公开登记制），岛台页面支持点开项目看任务详情与成果入口"
+            }
+          ],
+          "outputs": [
+            {
+              "name": "家庭阳台休闲角优化建议-照片细化版",
+              "url": "https://kerryyan0105-dot.github.io/work-island/outputs/P-005-T01.html"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
