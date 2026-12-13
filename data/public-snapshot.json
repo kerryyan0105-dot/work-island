@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": "2.0-draft",
-    "generated_at": "2026-12-13T10:23:33.049570+08:00",
-    "source_updated_at": "2026-12-13T10:23:33.024676+08:00"
+    "generated_at": "2026-12-13T10:49:48.974026+08:00",
+    "source_updated_at": "2026-12-13T10:49:48.944067+08:00"
   },
   "projects": [
     {
@@ -12,7 +12,7 @@
         "已完成": 3,
         "阻塞": 1
       },
-      "last_updated_rel": "11分钟前"
+      "last_updated_rel": "38分钟前"
     },
     {
       "project_id": "P-002",
@@ -29,7 +29,7 @@
         "已完成": 2,
         "执行中": 1
       },
-      "last_updated_rel": "9小时前"
+      "last_updated_rel": "10小时前"
     },
     {
       "project_id": "P-004",
@@ -37,13 +37,13 @@
       "status_counts": {
         "待分派": 1
       },
-      "last_updated_rel": "11分钟前"
+      "last_updated_rel": "38分钟前"
     },
     {
       "project_id": "P-005",
       "task_count": 1,
       "status_counts": {
-        "待分派": 1
+        "待审核": 1
       },
       "last_updated_rel": "刚刚"
     }
