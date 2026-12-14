@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": "2.0-draft",
-    "generated_at": "2026-12-13T19:10:16.753625+08:00",
-    "source_updated_at": "2026-12-13T19:10:16.714317+08:00"
+    "generated_at": "2026-12-14T13:44:33.899557+08:00",
+    "source_updated_at": "2026-12-14T07:45:38.603699+08:00"
   },
   "projects": [
     {
@@ -12,27 +12,27 @@
         "已完成": 3,
         "执行中": 1
       },
-      "last_updated_rel": "20分钟前",
+      "last_updated_rel": "18小时前",
       "tasks": [
         {
           "id": "P-001-T01",
           "state": "已完成",
-          "updated_rel": "11小时前"
+          "updated_rel": "1天前"
         },
         {
           "id": "P-001-T07",
           "state": "已完成",
-          "updated_rel": "8小时前"
+          "updated_rel": "1天前"
         },
         {
           "id": "P-001-T05",
           "state": "已完成",
-          "updated_rel": "11小时前"
+          "updated_rel": "1天前"
         },
         {
           "id": "P-001-T06",
           "state": "执行中",
-          "updated_rel": "20分钟前"
+          "updated_rel": "18小时前"
         }
       ]
     },
@@ -42,12 +42,12 @@
       "status_counts": {
         "执行中": 1
       },
-      "last_updated_rel": "11小时前",
+      "last_updated_rel": "1天前",
       "tasks": [
         {
           "id": "P-002-T01",
           "state": "执行中",
-          "updated_rel": "11小时前"
+          "updated_rel": "1天前"
         }
       ]
     },
@@ -58,22 +58,22 @@
         "已完成": 2,
         "执行中": 1
       },
-      "last_updated_rel": "18小时前",
+      "last_updated_rel": "1天前",
       "tasks": [
         {
           "id": "P-003-T01",
           "state": "已完成",
-          "updated_rel": "19小时前"
+          "updated_rel": "1天前"
         },
         {
           "id": "P-003-T02",
           "state": "已完成",
-          "updated_rel": "18小时前"
+          "updated_rel": "1天前"
         },
         {
           "id": "P-003-T03",
           "state": "执行中",
-          "updated_rel": "18小时前"
+          "updated_rel": "1天前"
         }
       ]
     },
@@ -83,12 +83,12 @@
       "status_counts": {
         "待分派": 1
       },
-      "last_updated_rel": "8小时前",
+      "last_updated_rel": "1天前",
       "tasks": [
         {
           "id": "P-004-T01",
           "state": "待分派",
-          "updated_rel": "8小时前"
+          "updated_rel": "1天前"
         }
       ]
     },
@@ -99,12 +99,12 @@
         "待审核": 1,
         "已完成": 1
       },
-      "last_updated_rel": "5小时前",
+      "last_updated_rel": "1天前",
       "tasks": [
         {
           "id": "P-005-T01",
           "state": "待审核",
-          "updated_rel": "7小时前",
+          "updated_rel": "1天前",
           "name": "家庭阳台休闲角优化建议编制",
           "stage": "Boss 补充指令（2026-12-13）：本任务定位调整为 A线·文字版辅助成果，继续执行不中断；保留全部过程记录与 v1-v3 成果，但不得标记为阳台视觉设计最终交付。视觉设计最终交付由 B线（P-005-T02）承担",
           "next": "作为辅助成果维持现状，配合 B线提供文字建议支撑；不再单独追求视觉交付升级",
@@ -135,7 +135,7 @@
         {
           "id": "P-005-T02",
           "state": "已完成",
-          "updated_rel": "5小时前"
+          "updated_rel": "1天前"
         }
       ]
     },
@@ -147,42 +147,42 @@
         "待审核": 1,
         "执行中": 1
       },
-      "last_updated_rel": "6小时前",
+      "last_updated_rel": "1天前",
       "tasks": [
         {
           "id": "P-006-T01",
           "state": "待分派",
-          "updated_rel": "7小时前"
+          "updated_rel": "1天前"
         },
         {
           "id": "P-006-T02",
           "state": "待分派",
-          "updated_rel": "7小时前"
+          "updated_rel": "1天前"
         },
         {
           "id": "P-006-T03",
           "state": "待分派",
-          "updated_rel": "7小时前"
+          "updated_rel": "1天前"
         },
         {
           "id": "P-006-T04",
           "state": "待分派",
-          "updated_rel": "7小时前"
+          "updated_rel": "1天前"
         },
         {
           "id": "P-006-T05",
           "state": "待分派",
-          "updated_rel": "7小时前"
+          "updated_rel": "1天前"
         },
         {
           "id": "P-006-T06",
           "state": "待审核",
-          "updated_rel": "7小时前"
+          "updated_rel": "1天前"
         },
         {
           "id": "P-006-T07",
           "state": "执行中",
-          "updated_rel": "6小时前"
+          "updated_rel": "1天前"
         }
       ]
     },
@@ -192,12 +192,12 @@
       "status_counts": {
         "执行中": 1
       },
-      "last_updated_rel": "5小时前",
+      "last_updated_rel": "1天前",
       "tasks": [
         {
           "id": "P-007-T01",
           "state": "执行中",
-          "updated_rel": "5小时前"
+          "updated_rel": "1天前"
         }
       ]
     },
@@ -205,14 +205,14 @@
       "project_id": "P-008",
       "task_count": 1,
       "status_counts": {
-        "执行中": 1
+        "待审核": 1
       },
-      "last_updated_rel": "17分钟前",
+      "last_updated_rel": "5小时前",
       "tasks": [
         {
           "id": "P-008-T01",
-          "state": "执行中",
-          "updated_rel": "17分钟前"
+          "state": "待审核",
+          "updated_rel": "5小时前"
         }
       ]
     },
@@ -220,14 +220,14 @@
       "project_id": "P-009",
       "task_count": 1,
       "status_counts": {
-        "执行中": 1
+        "待审核": 1
       },
-      "last_updated_rel": "刚刚",
+      "last_updated_rel": "5小时前",
       "tasks": [
         {
           "id": "P-009-T01",
-          "state": "执行中",
-          "updated_rel": "刚刚"
+          "state": "待审核",
+          "updated_rel": "5小时前"
         }
       ]
     }
